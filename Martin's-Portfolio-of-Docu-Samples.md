@@ -9,3 +9,6 @@ Here is my documentation.
 | col1 text | col2 text | col3 text |
 
 
+![This is a picture](https://github.com/MartinKalchev/TechnicalWriting/blob/main/graphics_low_poly_digital_art_minimalism_102027_1920x1080.jpg)
+
+
