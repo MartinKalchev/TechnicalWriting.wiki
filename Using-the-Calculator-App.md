@@ -1,5 +1,47 @@
 
-# Using the Calculator App
+# Overview
+
 The calculator app on your mobile device is the best way to perform arithmetical operations and this user guide will show you how to perform such operations.
 
-The first step of the process is to start the calculator application. After the application is open enter the first number, then enter the '+' sign and after that enter the second number that you want to add to the first number. The final step is to press the '=' sign to conclude the operation and you will see the result on your screen.
+## Available arithmetical operations
+
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+
+## Using the addition operation in 5 easy steps
+
+1. Start the calculator application.
+2. Enter the first number.
+3. Enter the '+' sign.
+4. Enter the second number.
+5. Press the '=' sign to conclude the operation and you will see the result on your screen.
+
+## Using the subtraction operation in 5 easy steps
+
+1. Start the calculator application.
+2. Enter the first number.
+3. Enter the '-' sign.
+4. Enter the second number.
+5. Press the '=' sign to conclude the operation and you will see the result on your screen.
+
+## Using the multiplication operation in 5 easy steps
+
+1. Start the calculator application.
+2. Enter the first number.
+3. Enter the '*' sign.
+4. Enter the second number.
+5. Press the '=' sign to conclude the operation and you will see the result on your screen.
+
+## Using the division operation in 5 easy steps
+
+1. Start the calculator application.
+2. Enter the first number.
+3. Enter the '/' sign.
+4. Enter the second number.
+5. Press the '=' sign to conclude the operation and you will see the result on your screen.
+
+# Summary
+
+The calculator app is a very intuitive and easy to use tool without you requiring any prior advanced technical skills.
