@@ -1,5 +1,4 @@
 Saving the open document with another title
-## Task
 ### Summary
 In this section we provide detailed information on how to save an opened document in excel with another title.
 ### Prerequisites
