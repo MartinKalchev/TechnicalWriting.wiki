@@ -1,6 +1,6 @@
 Saving the open document with another title
 ### Summary
-In this section we provide detailed information on how to save an opened document in excel with another title.
+You can save an opened document in excel with another title.
 ### Prerequisites
 You do not require any deep prior knowledge in excel in order for you to understand how you can achieve the given functionality of excel. A prerequisite is to have Microsoft Excel on your computer.
 ### Steps
