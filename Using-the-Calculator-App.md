@@ -42,6 +42,10 @@ The calculator app on your mobile device is the best way to perform arithmetical
 4. Enter the second number.
 5. Press the '=' sign to conclude the operation and you will see the result on your screen.
 
+# Infographic to help out with the use case of the app
+
+
+
 # Summary
 
 The calculator app is a very intuitive and easy to use tool without you requiring any prior advanced technical skills.
