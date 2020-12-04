@@ -44,6 +44,8 @@ The calculator app on your mobile device is the best way to perform arithmetical
 
 ## Infographic to help out with the use case of the app
 
+![This is a picture](https://github.com/MartinKalchev/TechnicalWriting/blob/main/calculator_instructions.pdf)
+
 
 
 # Summary
