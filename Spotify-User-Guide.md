@@ -16,3 +16,5 @@ Spotify is available across a wide range of devices, including computers, phones
 * Create your own Radio stations.
 
 ***
+
+[Get started with Spotify](https://github.com/MartinKalchev/TechnicalWriting/wiki/Get-Started-with-Spotify)
