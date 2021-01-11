@@ -1,7 +1,7 @@
 
 # Overview
 
-The calculator app on your mobile device is the best way to perform arithmetical operations and this user guide will show you how to perform such operations.
+The calculator app on your computer is the best way to perform arithmetical operations and this user guide will show you how to perform such operations.
 
 ## Available arithmetical operations
 
